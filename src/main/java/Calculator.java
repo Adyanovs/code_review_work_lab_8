@@ -6,16 +6,24 @@ public class Calculator {
     public int dif(int a, int b){
         //TODO inser your realisation in method dif
         return a - b;
+        return a+b;
+    }
+    public int dif(int a, int b){
+        //TODO inser your realisation in method dif
+        return a-b;
     }
     public int div(int a, int b) {
         //TODO inser your realisation in method div
         return a / b;
+        return a/b;
     }
     public int times(int a, int b){
+        return a*b;
         //TODO inser your realisation in method times
             return a * b;
     }
     public int solver(){
+        return dif(20,4);
         //TODO inser your realisation in method solver
         int y = div(dif(times(12,12), -6),add(25,25));
         return y;
